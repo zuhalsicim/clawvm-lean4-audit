@@ -1,0 +1,13 @@
+import ClawVMVerify.Writeback
+import ClawVMVerify.Selector
+
+#print axioms ClawVMVerify.clawvm_inv4_batch_toctou_counterexample
+#print axioms ClawVMVerify.commitSafe_preserves_inv4
+#print axioms ClawVMVerify.commitBatchSafe_preserves_inv4
+#print axioms ClawVMVerify.clawvm_inv5_dead_in_engine_counterexample
+#print axioms ClawVMVerify.commitSafe_enforces_inv5
+#print axioms ClawVMVerify.validateEntry_enforces_inv5_when_synced
+#print axioms ClawVMVerify.clawvm_rejected_dirty_loss_counterexample
+#print axioms ClawVMVerify.selective_clear_preserves_rejected_dirty
+#print axioms ClawVMVerify.clawvm_selector_drops_feasible_upgrade_counterexample
+#print axioms ClawVMVerify.applyFrontierSteps_budget_safe

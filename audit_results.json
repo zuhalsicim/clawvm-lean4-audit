@@ -1,0 +1,22 @@
+{
+  "inv4_batch_toctou": {
+    "trials": 1000,
+    "unpatched_violations": 1000,
+    "patched_violations": 0
+  },
+  "inv5_hard_pin_engine": {
+    "trials": 200,
+    "unpatched_leaks": 200,
+    "patched_leaks": 0
+  },
+  "dirty_bit_drop_on_reject": {
+    "trials": 200,
+    "unpatched_drops": 200,
+    "patched_drops": 0
+  },
+  "selector_phase2_missed_upgrades": {
+    "trials": 1000,
+    "cases_dropping_feasible_upgrade": 940,
+    "total_tiers_missed": 1031
+  }
+}

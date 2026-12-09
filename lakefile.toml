@@ -1,0 +1,6 @@
+name = "clawvm-lean4-audit"
+version = "0.1.0"
+defaultTargets = ["ClawVMVerify"]
+
+[[lean_lib]]
+name = "ClawVMVerify"
