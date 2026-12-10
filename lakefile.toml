@@ -1,5 +1,9 @@
 name = "clawvm-lean4-audit"
 version = "0.1.0"
+description = "Constructive Lean 4.36.0 formalization of ClawVM writeback safety and Phase-2 selector invariants (10 theorems, 0 sorry, 0 Classical.choice)"
+license = "MIT"
+homepage = "https://zuhalsicimkaradavut.com"
+keywords = ["formal-verification", "state-machine", "virtual-machine", "zero-sorry"]
 defaultTargets = ["ClawVMVerify"]
 
 [[lean_lib]]
