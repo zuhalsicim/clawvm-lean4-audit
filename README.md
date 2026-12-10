@@ -8,6 +8,10 @@
   <a href="https://zuhalsicimkaradavut.com"><img src="https://img.shields.io/badge/Author-zuhalsicimkaradavut.com-2C3E50.svg" alt="zuhalsicimkaradavut.com"></a>
 </p>
 
+<p align="center">
+  <img src="assets/overview.svg" alt="clawvm-lean4-audit overview diagram" width="100%">
+</p>
+
 > **Quick Run:** `lake build && lake env lean ClawVMVerify/AxiomsCheck.lean` (10 constructive Lean 4 theorems backing [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) + 2,400 differential stress trials in `audit_results.json`)
 
 Constructive Lean 4.36.0 formalization of the three-phase writeback protocol (`clawvm_runtime/writeback.py`, `clawvm_runtime/engine.py`) and Phase-2 representation selector (`clawvm_runtime/selector.py`) from [`mpi-dsg/clawvm`](https://github.com/mpi-dsg/clawvm) (M. Rafique and L. Bindschaedler, *ClawVM*, EuroMLSys 2026).
